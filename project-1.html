@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sayurbox – Design System | Yohanes Goldentin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="main-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <img src="img/logo.png" alt="image" class="logo-img" />
+        </a>
+        <nav>
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#experience">Experience</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- PROJECT CONTENT -->
+  <div class="project-wrap">
+    <div class="container">
+
+      <!-- Breadcrumb image -->
+      <img src="img/logo-sbox.png" alt="image" class="breadcrumb-img" />
+
+      <!-- Top: Title + Meta  |  Hero Image -->
+      <div class="project-top">
+
+        <div class="project-meta">
+          <h1>Design System</h1>
+
+          <div class="meta-row">
+            <div class="meta-label">Scope</div>
+            <div class="meta-value">Design, CSS</div>
+          </div>
+
+          <div class="meta-row">
+            <div class="meta-label">Industry</div>
+            <div class="meta-value">E-groceries</div>
+          </div>
+
+          <div class="meta-row">
+            <div class="meta-label">Timeline</div>
+            <div class="meta-value">Q2 – 2020</div>
+          </div>
+        </div>
+
+        <div>
+          <img src="img/sayurbox-hero.png" alt="image" class="hero-proj-img" />
+        </div>
+
+      </div>
+
+      <!-- Background -->
+      <div class="proj-section">
+        <div class="sec-label">Background</div>
+        <div class="two-col">
+
+          <!-- Left: background image -->
+          <div>
+            <img src="img/sayurbox-background.png" alt="image" class="sayurbox-background" />
+          </div>
+
+          <!-- Right: problem + objective -->
+          <div class="rich">
+            <h4>Problem Statement</h4>
+            <ul>
+              <li>The Consumer App and internal tools had inconsistent design</li>
+              <li>As Sayurbox grew, we kept building new apps to support operations, and the inconsistency grew with it.</li>
+              <li>After three years, the design team had no proper documentation. No design tokens, no shared UI kit, and icons were not consistent.</li>
+              <li>On the engineering side, duplicate assets like colors and buttons kept piling up in the component library.</li>
+            </ul>
+
+            <h4>Objective</h4>
+            <p>Build a design system that helps both designers and engineers work with the same design language.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Design Token -->
+      <div class="proj-section">
+        <div class="sec-label">Design Token</div>
+
+        <p class="proj-desc">
+          The design team worked together to define a consistent visual style for Sayurbox that can grow with the company. This section shows some of the documentation we created.
+        </p>
+
+        <div class="two-col" style="align-items: start;">
+
+          <!-- Left: tall single image -->
+          <div>
+            <img src="img/sayurbox-color-token.svg" alt="image" class="sayurbox-color-token" />
+          </div>
+
+          <!-- Right: three stacked images -->
+          <div class="img-stack">
+            <img src="img/sayurbox-typo.png" alt="image" class="sayurbox-typo" />
+            <img src="img/sayurbox-space.png" alt="image" class="sayurbox-space" />
+            <img src="img/sayurbox-shadow.png" alt="image" class="sayurbox-shadow" />
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Implementation in CSS -->
+      <div class="proj-section">
+        <div class="sec-label">Implementation in CSS</div>
+
+        <p class="proj-desc">
+          To help reduce the workload for engineers, I also wrote the CSS for our new design style so they could plug it directly into their library. Here is the example of design token and some component like button
+        </p>
+
+        <div class="two-col" style="align-items: start;">
+
+          <!-- Left: Design Token column -->
+          <div>
+            <div class="col-title">Design Token</div>
+            <div class="img-stack">
+              <img src="img/sayurbox-code-color.png" alt="image" style="width:100%; height:auto; object-fit:cover; border-radius:6px;" />
+              <img src="img/sayurbox-code-spacetypo.png" alt="image" style="width:100%; height:auto; object-fit:cover; border-radius:6px;" />
+            </div>
+          </div>
+
+          <!-- Right: Component - Button column -->
+          <div>
+            <div class="col-title">Component – Button</div>
+            <div class="img-stack">
+              <img src="img/sayurbox-code-buttonsize.png" alt="image" style="width:100%; height:auto; object-fit:cover; border-radius:6px;" />
+              <img src="img/sayurbox-code-buttonprimary.png" alt="image" style="width:100%; height:auto; object-fit:cover; border-radius:6px;" />
+              <img src="img/sayurbox-code-buttonsecond.png" alt="image" style="width:100%; height:auto; object-fit:cover; border-radius:6px;" />
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div class="proj-section result-block">
+        <div class="sec-label">Result</div>
+        <p class="result-text">
+          The design system reached <span class="hl-green">100%</span> adoption on the engineering side. Designers and engineers now speak the same design language.
+        </p>
+      </div>
+
+    </div><!-- /container -->
+  </div><!-- /project-wrap -->
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Yohanes Goldentin</p>
+    </div>
+  </footer>
+
+  <!-- Sticky header scroll effect -->
+  <script>
+    const header = document.getElementById('main-header');
+    window.addEventListener('scroll', function () {
+      header.classList.toggle('scrolled', window.scrollY > 10);
+    });
+  </script>
+
+</body>
+</html>
